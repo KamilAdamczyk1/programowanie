@@ -12,8 +12,3 @@ result=''
 for i in arr:
     result+=str(i)+' '
 print('Every value separated', result)
-
-# for i in arr:
-#     result+=i
-
-# print(i)
