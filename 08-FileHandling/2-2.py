@@ -8,10 +8,9 @@ seven_wonders = [
    "Taj Mahal"
 ]
 
-file_name = 'seven_wonders.txt'
+file_name='seven_wonders.txt'
 
-sorted_wonders = sorted(seven_wonders)
-
+sortedwonders=sorted(seven_wonders)
 with open(file_name, 'w') as file:
-    for item in sorted_wonders:
-        file.write(item + '\n')
+    for line in sortedwonders:
+        file.write(line+'\n')

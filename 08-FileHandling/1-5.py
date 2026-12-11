@@ -1,6 +1,5 @@
-i=1
 with open('countries.txt', 'r') as file:
-    for line in file:
-        print(str(i), line, end="")
-        i+=1
-print('\n')
+    a=1
+    for i in file:
+        print(f'{a}. {i}', end='')
+        a+=1

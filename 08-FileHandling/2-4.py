@@ -1,10 +1,9 @@
-employees_file = 'it_company.csv'
-position_file = 'software_engineer.txt'
+job='Software Engineer'
+originfilename='it_company.csv'
+destination='software_engineer.txt'
 
-job_title = 'Software Engineer'
-
-with open(employees_file, 'r') as file:
-    with open(position_file, 'w') as file1:
+with open(originfilename, 'r') as file:
+    with open(destination, 'w') as file1:
         for line in file:
-            if job_title in line:
+            if job in line:
                 file1.write(line)
